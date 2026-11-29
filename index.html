@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xmax API recording test</title>
+    <style>
+      body { margin: 0; font-family: system-ui, sans-serif; background: #111; color: #eee; }
+      main { max-width: 1100px; margin: 0 auto; padding: 20px; }
+      #video-container { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; overflow: hidden; }
+      button { padding: 10px 18px; border: 0; border-radius: 8px; background: #6d5cff; color: white; font-weight: 700; cursor: pointer; }
+      button:disabled { opacity: .5; cursor: default; }
+      #status { margin: 12px 0; font-weight: 700; }
+      #log { white-space: pre-wrap; font: 12px/1.5 ui-monospace, monospace; background: #1d1d1d; padding: 12px; border-radius: 8px; min-height: 130px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Xmax API recording test</h1>
+      <div id="video-container"></div>
+      <p><button id="start">Start 15 second API test</button></p>
+      <div id="status">idle</div>
+      <div id="log"></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

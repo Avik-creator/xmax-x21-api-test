@@ -1,0 +1,20 @@
+{
+  "name": "xmax-api-demo",
+  "version": "1.0.0",
+  "description": "Minimal Xmax X2.1 Web SDK realtime recording test",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@xmaxai/web-sdk": "^1.1.5",
+    "typescript": "^7.0.2",
+    "vite": "^7.3.8"
+  }
+}
